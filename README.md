@@ -6,6 +6,7 @@ BO3-Generator[BO3Creator] is a plugin originally developed by **B0bul0**. This i
 
 - Added some optimization features
 - Removed the BO3 limit
+- New commands
 
 ## Description
 
